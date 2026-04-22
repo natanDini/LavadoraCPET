@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Resultado</title>
+</head>
+<body>
+
+<h2>Resultado do Consumo</h2>
+
+<p><b>Nome do aluno:</b> <span th:text="${nome}"></span></p>
+
+<p><b>Gasto da Lavadora:</b> <span th:text="${total}"></span> kWh</p>
+
+<p><b>Mês com maior consumo:</b> <span th:text="${mesMaior}"></span></p>
+
+<p><b>Mês com menor consumo:</b> <span th:text="${mesMenor}"></span></p>
+
+<a href="/">Voltar</a>
+
+</body>
+</html>
